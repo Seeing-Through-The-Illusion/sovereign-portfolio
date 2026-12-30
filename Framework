@@ -1,0 +1,52 @@
+# Sovereign Portfolio Framework
+
+Capital-allocation companion to the Sovereign OS: allocation rules, risk gates, and minimized overhead rules for compounding wealth.
+
+## 1. Why This Exists
+
+Sovereign Portfolio is built to compound capital without leverage, minimize operational and administrative overhead, and maintain lower volatility than broad equity indexes without requiring a bond allocation—so the methodology remains usable through retirement.
+
+* **Zero leverage:** Eliminates margin calls, forced liquidations, and refinancing overhang during credit contractions.
+* **Minimal overhead:** Avoids high-fee active funds, complex derivative overlays, and constant desk management.
+* **No bond requirement:** Uses money market liquidity and disciplined equity deployment rather than duration-exposed fixed income, which can suffer alongside equities during rate shocks.
+* **Retirement durability:** Treats capital allocation as a repeatable rule set rather than a market-timing sprint, keeping the denominator compressed across accumulation and drawdown years.
+* **System alignment:** Pairs with the Financial Utility Matrix (FUM) and denominator-mastery axioms in Sovereign OS, treating allocation as a verb rather than a static monument[cite: 2, 3, 16].
+
+## 2. Fixed Universe & Cash Baseline
+
+The portfolio operates inside a closed, pre-approved universe of equities rather than ad-hoc watchlists or speculative rotations.
+
+* **Starting anchor:** Dry powder begins in a money market fund (or equivalent cash-reserve sleeve) to preserve principal liquidity and fund scheduled entries.
+* **Fixed universe:** Only companies that pass durability and balance-sheet criteria enter the eligible roster; additions and removals require an explicit governance review.
+* **Keystone / go-no-go discipline:** De-risk assumptions with low-cost verification before committing heavy capital or irreversible plumbing[cite: 10].
+* **Scope boundary:** Public documentation defines the rules, gates, and limits; individual stock selections, trade logs, and Excel templates remain outside the public repo.
+
+## 3. Execution & Escalation Rules
+
+Deployment is systematic first and opportunistic second, preventing both cash paralysis and all-in chasing.
+
+* **Weekly baseline buys:** Deploy a fixed weekly tranche from the money market sleeve into eligible names on a recurring schedule.
+* **Escalated buys on downturns or volatility spikes:** Increase tranche size according to pre-set drawdown or implied-volatility tiers rather than discretionary conviction.
+* **52-week low proximity:** Concentrate opportunistic add-ons in universe names trading near or within a defined band of their 52-week lows, provided the thesis remains intact.
+* **No forced selling on noise:** Avoid churning core positions on short-term macro headlines; let cash-flow inflows and scheduled tranches do the rebalancing work.
+
+## 4. Concentration Limits & Risk Gates
+
+Position sizing and risk gates enforce survivability before upside.
+
+* **Single-name cap:** Hard ceiling on any individual equity as a percentage of total portfolio value so no single operational or idiosyncratic failure breaks the system.
+* **Sector / theme cap:** Upper bound on correlated exposures across the fixed universe.
+* **Cash-reserve floor:** Minimum money market buffer retained so escalated downturn buys do not exhaust liquidity on the first leg down.
+* **Thesis-break & kill-switch gates:** Mandatory review, halt, or exit if fundamentals, balance-sheet solvency, or governance deteriorate—or if a sleeve fails its validation/automation threshold without sunk-cost rationalization[cite: 4, 10, 11].
+
+## 5. Three-Phase Rollout
+
+Rollout follows a staged sequence designed to minimize transition drag and survive the "Architect's Tax" (the quiet period before real-world telemetry compounds)[cite: 2, 11]:
+
+* **Phase 1 — Foundation & Restatement:** Establish the money market anchor, lock the fixed equity universe, publish the restatement/scope boundary, and verify weekly order plumbing under conservative caps.
+* **Phase 2 — Calibration & Escalation:** Activate downturn/volatility escalation tiers and 52-week-low add-on rules while auditing cash-burn rate, and concentration levels.
+* **Phase 3 — Steady-State & Retirement Readiness:** Run the full rule set across market cycles with minimal intervention, maintaining discipline and withdrawal/re-funding rules without leverage or bonds.
+
+## License
+
+Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) — Second Life Forge LLC. See `LICENSE`.
